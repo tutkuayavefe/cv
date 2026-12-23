@@ -23,7 +23,7 @@ Open <http://localhost:8000/>. No application server or package installation is 
 
 ## Export
 
-- **Export PDF:** opens the browser print dialog; select **Save as PDF**, A4, 100% scale, and disable browser headers and footers. The layout is designed for two pages.
+- **Export PDF:** opens the browser print dialog; select **Save as PDF**, A4, 100% scale, and leave browser headers and footers disabled if your browser still offers that setting. The two-page print layout suppresses browser-generated timestamps, URLs and page headers/footers and omits the decorative site footer.
 - **Export Word:** downloads a native, editable Office Open XML `.docx` document generated in the browser without external dependencies.
 
 ## Project structure
