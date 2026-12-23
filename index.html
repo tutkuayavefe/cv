@@ -9,9 +9,10 @@
   <script src="app.js" defer></script>
 </head>
 <body>
-  <div class="actions" aria-label="CV export options">
-    <button class="button button-light" id="export-word" type="button">Export Word</button>
+  <div class="actions" role="group" aria-label="CV export options">
+    <button class="button button-light" id="export-word" type="button">Export Word (.docx)</button>
     <button class="button button-dark" id="export-pdf" type="button">Export PDF</button>
+    <span class="sr-only" id="export-status" role="status" aria-live="polite"></span>
   </div>
 
   <main class="resume" id="resume">
@@ -30,7 +31,7 @@
 
     <section>
       <h2>Summary</h2>
-      <p>QA Engineer with 7+ years of experience in backend, web and mobile application testing using both manual and automated approaches. Skilled in creating comprehensive test plans, developing automation frameworks and collaborating with cross-functional teams in agile environments. Highly organized, detail-oriented and committed to delivering high-quality software with strong problem-solving and communication skills.</p>
+      <p>QA Automation Engineer with 8+ years of experience in manual and automated testing across web, API, backend and mobile applications. Skilled in test planning and automation framework development, with a focus on end-to-end testing, microservice validation and CI/CD integration using Cypress, TypeScript, Kotlin and REST Assured. Experienced in validating connected-vehicle data through real-vehicle testing, backend log analysis and automated regression suites, working closely with cross-functional Agile teams to deliver reliable software.</p>
     </section>
 
     <section>
@@ -62,7 +63,7 @@
         <div class="job-heading"><div><h3>Software QA Engineer</h3><p class="company">InstaFreight GmbH <span>· Frankfurt</span></p></div><time>03/2021 – 09/2021</time></div>
         <ul><li>Performed manual testing of web applications, focusing on UI specifications and functionality; reported and tracked defects.</li></ul>
       </article>
-      <article class="job">
+      <article class="job print-page-start">
         <div class="job-heading"><div><h3>Software QA Engineer</h3><p class="company">Staxter GmbH <span>· Frankfurt</span></p></div><time>10/2020 – 03/2021</time></div>
         <ul>
           <li>Tested UI elements, alignment, images and redirections for web and mobile applications.</li>
@@ -93,24 +94,15 @@
     </section>
 
     <section class="last-section">
-      <h2>Languages &amp; Certificates</h2>
-      <p class="languages"><strong>Languages:</strong> Turkish (native), English (full professional proficiency), German (intermediate)</p>
+      <h2>Languages &amp; Certifications</h2>
+      <p class="languages"><strong>Languages:</strong> Turkish (native), English (full professional proficiency), German (B1, telc certified)</p>
       <ul class="certificates">
+        <li>ISTQB Foundation Level Certified Tester <span>(ISTQB, Jul 2020)</span></li>
+        <li>telc Deutsch B1 <span>(telc GmbH, Feb 2026)</span></li>
         <li>Google Prompting Essentials Specialization <span>(Coursera, Apr 2026)</span></li>
         <li>AI Training Camp <span>(Mercedes-Benz Group AG, Apr 2026)</span></li>
-        <li>telc Deutsch B1 <span>(telc GmbH, Feb 2026)</span></li>
-        <li>Agile Testing Days 2025 <span>(trendig technology services GmbH, Nov 2025)</span></li>
-        <li>Sprachzertifikat Deutsch A1.2 <span>(Sprachschule Aktiv München, Jul 2022)</span></li>
-        <li>Sprachzertifikat Deutsch A1.1 <span>(Sprachschule Aktiv München, Jun 2022)</span></li>
         <li>API Testing and Test Automation via Postman <span>(Udemy, Dec 2020)</span></li>
-        <li>Selenium WebDriver with Java for Beginners <span>(Udemy, Dec 2020)</span></li>
         <li>JMeter: Performance and Load Testing <span>(LinkedIn, Dec 2020)</span></li>
-        <li>ISTQB Foundation Level Certified Tester <span>(ISTQB, Jul 2020)</span></li>
-        <li>Selenium Essential Training <span>(LinkedIn, Apr 2020)</span></li>
-        <li>UX Design: 7 Implementation Planning <span>(LinkedIn, Apr 2020)</span></li>
-        <li>Mobile Testing Masterclass (2020) From The Beginning <span>(Udemy, Mar 2020)</span></li>
-        <li>CCNA1 <span>(Cisco Networking Academy, Jan 2016)</span></li>
-        <li>Babbel German A1 and A2 certificates</li>
       </ul>
     </section>
     <footer>Curriculum Vitae <span>·</span> Tutku Ayavefe</footer>

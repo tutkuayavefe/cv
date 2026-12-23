@@ -9,7 +9,7 @@ Personal CV website for Tutku Ayavefe, QA and test automation engineer based in 
 - Responsive, static HTML/CSS/JavaScript website
 - Professional experience, skills, education, languages and certificates
 - Contact via email and LinkedIn (the public version omits the phone number)
-- PDF and Word export controls
+- A4 PDF printing, native editable .docx export and keyboard-visible focus indicators
 
 ## Run locally
 
@@ -23,8 +23,8 @@ Open <http://localhost:8000/>. No application server or package installation is 
 
 ## Export
 
-- **Export PDF:** opens the browser print dialog; select **Save as PDF**.
-- **Export Word:** downloads a Word-compatible HTML-based `.doc` file (not a native `.docx`).
+- **Export PDF:** opens the browser print dialog; select **Save as PDF**, A4, 100% scale, and disable browser headers and footers. The layout is designed for two pages.
+- **Export Word:** downloads a native, editable Office Open XML `.docx` document generated in the browser without external dependencies.
 
 ## Project structure
 
