@@ -33,10 +33,9 @@ li { padding-left: 2px; margin: 0 0 3px; }
 .detail { margin: 5px 0 0; color: #59666d; font-size: 11.5px; }
 .last-section p + p { margin-top: 7px; }
 .languages { margin-bottom: 4px !important; }
-.certificates { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 22px; margin-top: 7px; font-size: 11.4px; line-height: 1.4; }
-.certificates li { margin: 0; }
-footer { margin-top: 30px; padding-top: 10px; border-top: 1px solid #d8dfe2; color: #52616a; font-size: 10px; }
-footer span { padding: 0 4px; }
+.certificates { display: block; margin-top: 9px; font-size: 12px; line-height: 1.5; }
+.certificates li { margin-bottom: 4px; }
+.certificates li span { color: #52616a; }
 @media (max-width: 650px) {
   body { padding: 14px 10px 30px; }
   .resume { padding: 32px 24px; }
@@ -47,7 +46,6 @@ footer span { padding: 0 4px; }
   .job-heading > div, .education > div { min-width: 0; }
   address { overflow-wrap: anywhere; }
   time { font-size: 10px; }
-  .certificates { grid-template-columns: 1fr; }
 }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 .button:focus-visible, a:focus-visible { outline: 3px solid #175a8a; outline-offset: 3px; }
@@ -58,7 +56,7 @@ footer span { padding: 0 4px; }
 @media print {
   :root { background: #fff; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
   body { padding: 0; }
-  .actions, footer { display: none; }
+  .actions { display: none; }
   .header { flex-direction: row; gap: 28px; }
   address { text-align: right; }
   .job-heading, .education { flex-wrap: nowrap; }
@@ -78,5 +76,6 @@ footer span { padding: 0 4px; }
   .job { margin-bottom: 13px; }
   ul { font-size: 12.5px; line-height: 1.45; }
   li { margin-bottom: 4px; }
-  .certificates { grid-template-columns: 1fr 1fr; gap: 1px 14px; font-size: 11.6px; line-height: 1.4; }
+  .certificates { font-size: 11.6px; line-height: 1.4; }
+  .certificates li { margin-bottom: 3px; }
 }
